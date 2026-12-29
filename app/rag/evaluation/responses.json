@@ -1,0 +1,622 @@
+[
+  {
+    "question": "Where is Voltron Nevera and how long does the ride last?",
+    "answer": "Voltron Nevera powered by Rimac is in the Croatia themed area at Europa-Park. [ride-86-profile]\nThe listed ride duration for Voltron Nevera powered by Rimac is 3 minutes. [ride-86-profile]",
+    "sources": [
+      {
+        "id": "ride-86-profile",
+        "title": "Voltron Nevera powered by Rimac",
+        "score": 0.73411,
+        "passage": "Voltron Nevera powered by Rimac is in the Croatia themed area at Europa-Park. A multi-launch roller coaster themed around Nikola Tesla with four launches, seven inversions and a 105-degree launch. The listed ride duration is 3 minutes. Its listed top speed is 100 km/h. The listed ride height is 32.5 m.",
+        "url": "https://www.europapark.de/en/theme-park/attractions/voltron-nevera-powered-rimac"
+      }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "retrieved_ids": [
+      "ride-86-profile",
+      "ride-86-season",
+      "ride-86-requirements",
+      "tips-single-rider",
+      "ride-86-safety",
+      "pre-availability",
+      "mir-retirement",
+      "lost-collection"
+    ]
+  },
+  {
+    "question": "What are the minimum rider heights for Silver Star, blue fire and WODAN?",
+    "answer": "The minimum rider height for Silver Star is 140 cm. [ride-70-requirements]\nThe minimum rider height for blue fire Megacoaster is 130 cm. [ride-93-requirements]\nThe minimum rider height for WODAN - Timburcoaster is 120 cm. [ride-87-requirements]",
+    "sources": [
+      {
+        "id": "ride-70-requirements",
+        "title": "Silver Star",
+        "score": 0.66308,
+        "passage": "Silver Star has a minimum age of 11 years and a minimum rider height of 140 cm.",
+        "url": "https://www.europapark.de/en/theme-park/attractions/silver-star"
+      },
+      {
+        "id": "ride-93-requirements",
+        "title": "blue fire Megacoaster",
+        "score": 0.63744,
+        "passage": "blue fire Megacoaster has a minimum age of 7 years and a minimum rider height of 130 cm.",
+        "url": "https://www.europapark.de/en/theme-park/attractions/blue-fire-megacoaster"
+      },
+      {
+        "id": "ride-87-requirements",
+        "title": "WODAN - Timburcoaster",
+        "score": 0.53307,
+        "passage": "WODAN - Timburcoaster has a minimum age of 6 years and a minimum rider height of 120 cm. An adult must accompany a rider who is under 8 years old or shorter than 130 cm. Both minimum requirements still apply.",
+        "url": "https://www.europapark.de/en/theme-park/attractions/wodan-timburcoaster"
+      }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "retrieved_ids": [
+      "ride-70-requirements",
+      "ride-93-requirements",
+      "ride-87-requirements",
+      "tips-single-rider",
+      "ride-70-profile",
+      "ride-93-profile",
+      "ride-93-season",
+      "ride-87-season",
+      "ride-70-safety",
+      "ride-87-profile"
+    ]
+  },
+  {
+    "question": "Are Atlantica, Fjord-Rafting and Tirol Log Flume open in December?",
+    "answer": "Fjord-Rafting is outside its listed season during HALLOWinter and winter, including December. [ride-30-season]\nTirol Log Flume is outside its listed season during HALLOWinter and winter, including December. [ride-79-season]\nAtlantica SuperSplash is outside its listed season during HALLOWinter and winter, including December. [ride-6-season]",
+    "sources": [
+      {
+        "id": "ride-30-season",
+        "title": "Fjord-Rafting",
+        "score": 0.64591,
+        "passage": "Fjord-Rafting only lists summer and Halloween as operating seasons. It is outside its listed season during HALLOWinter and winter, including December. The ride page also lists Water fun.",
+        "url": "https://www.europapark.de/en/theme-park/attractions/fjord-rafting"
+      },
+      {
+        "id": "ride-79-season",
+        "title": "Tirol Log Flume",
+        "score": 0.55035,
+        "passage": "Tirol Log Flume only lists summer and Halloween as operating seasons. It is outside its listed season during HALLOWinter and winter, including December. The ride page also lists Water fun, Baby-Switch.",
+        "url": "https://www.europapark.de/en/theme-park/attractions/tirol-log-flume"
+      },
+      {
+        "id": "ride-6-season",
+        "title": "Atlantica SuperSplash",
+        "score": 0.5004,
+        "passage": "Atlantica SuperSplash only lists summer and Halloween as operating seasons. It is outside its listed season during HALLOWinter and winter, including December. The ride page also lists Water fun.",
+        "url": "https://www.europapark.de/en/theme-park/attractions/atlantica-supersplash"
+      }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "retrieved_ids": [
+      "ride-30-season",
+      "ride-79-season",
+      "ride-6-season",
+      "winter-christmas",
+      "winter-exception",
+      "hours-winter",
+      "hours-halloween",
+      "ride-30-profile",
+      "ride-79-profile",
+      "pre-availability",
+      "ride-79-safety"
+    ]
+  },
+  {
+    "question": "Can a 6-year-old who is exactly 120 cm tall ride ARTHUR and Pegasus without an adult?",
+    "answer": "The rider meets the age and height thresholds to ride ARTHUR without an adult (6 years and 120 cm). [ride-2-requirements]\nThis rider needs an adult on Pegasus. The rule applies to riders under 8 years old or shorter than 130 cm. [ride-58-requirements]",
+    "sources": [
+      {
+        "id": "ride-2-requirements",
+        "title": "ARTHUR",
+        "score": 0.69132,
+        "passage": "ARTHUR has a minimum age of 4 years and a minimum rider height of 100 cm. An adult must accompany a rider who is under 6 years old or shorter than 120 cm. Both minimum requirements still apply.",
+        "url": "https://www.europapark.de/en/theme-park/attractions/arthur"
+      },
+      {
+        "id": "ride-58-requirements",
+        "title": "Pegasus",
+        "score": 0.71347,
+        "passage": "Pegasus has a minimum age of 4 years and a minimum rider height of 100 cm. An adult must accompany a rider who is under 8 years old or shorter than 130 cm. Both minimum requirements still apply.",
+        "url": "https://www.europapark.de/en/theme-park/attractions/pegasus"
+      }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "retrieved_ids": [
+      "ride-58-requirements",
+      "ride-2-requirements",
+      "ride-58-profile",
+      "ride-58-safety",
+      "ride-2-profile",
+      "ride-2-safety",
+      "ride-2-season",
+      "ride-58-season",
+      "safety-limits"
+    ]
+  },
+  {
+    "question": "Where can I rent a stroller and leave a suitcase in a locker?",
+    "answer": "Hire a pushchair or stroller at the main entrance or hotel parking entrance. [family-pushchairs]\nLuggage storage is available in a limited number of lockers at the main entrance. [tips-lockers]",
+    "sources": [
+      {
+        "id": "family-pushchairs",
+        "title": "Family day out at Europa-Park",
+        "score": 0.63568,
+        "passage": "Hire a pushchair or stroller at the main entrance or hotel parking entrance. The child must be able to sit upright. The park lists a €5 hire charge and €50 deposit as of December 2026.",
+        "url": "https://www.europapark.de/en/theme-park/tickets-offers/family-day-out-europa-park"
+      },
+      {
+        "id": "tips-lockers",
+        "title": "Tips for your Europa-Park visit",
+        "score": 0.61436,
+        "passage": "Luggage storage is available in a limited number of lockers at the main entrance. As checked in December 2026, the small size (36 × 35 × 57 cm) costs €1 and the large size (92 × 55 × 80 cm) costs €4. Each extra opening costs €1. Check current charges on site.",
+        "url": "https://www.europapark.de/en/theme-park/info/plan-your-visit/tips-your-europa-park-visit"
+      }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "retrieved_ids": [
+      "family-pushchairs",
+      "tips-lockers",
+      "access-toilet",
+      "safety-cameras",
+      "shops-delivery",
+      "arrival-drop-off",
+      "access-wheelchair",
+      "lost-collection",
+      "map-map",
+      "mir-event"
+    ]
+  },
+  {
+    "question": "Can I use VirtualLine for WODAN and move my reservation to another time?",
+    "answer": "You cannot move the assigned time in the VirtualLine queue. [virtual-limits]\nWODAN is listed in the VirtualLine guide. [virtual-rides]",
+    "sources": [
+      {
+        "id": "virtual-limits",
+        "title": "VirtualLine at Europa-Park",
+        "score": 0.59102,
+        "passage": "Each ticket can join only one VirtualLine queue at a time. You may cancel in the app but cannot move the assigned time. Late arrivals lose the slot and must queue again.",
+        "url": "https://www.europapark.de/en/theme-park/info/plan-your-visit/virtualline-europa-park"
+      },
+      {
+        "id": "virtual-rides",
+        "title": "VirtualLine at Europa-Park",
+        "score": 0.34645,
+        "passage": "The VirtualLine guide lists blue fire, Pirates in Batavia, Poseidon, Voletarium, Voltron and WODAN, plus Euro-Mir on its historical list. Check the app's VirtualLine filter on the day. The list does not guarantee a slot.",
+        "url": "https://www.europapark.de/en/theme-park/info/plan-your-visit/virtualline-europa-park"
+      }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "retrieved_ids": [
+      "virtual-limits",
+      "virtual-tickets",
+      "virtual-booking",
+      "virtual-rides",
+      "virtual-capacity",
+      "tips-picnic",
+      "ride-87-safety",
+      "tickets-hotels",
+      "ride-87-profile",
+      "tickets-gate",
+      "tickets-two-days",
+      "tips-undated"
+    ]
+  },
+  {
+    "question": "Which bus lines connect the station to Europa-Park and what must a group of 15 do in advance?",
+    "answer": "The guide lists bus lines 7231, 570 and 572 from Ringsheim or Herbolzheim. [rail-train]\nGroups of more than ten people travelling by bus from Ringsheim or Herbolzheim to the park must book at least three working days ahead using the bus operator's form. [rail-groups]",
+    "sources": [
+      {
+        "id": "rail-train",
+        "title": "Travelling to the Europa-Park Resort by bus and train",
+        "score": 0.75536,
+        "passage": "To reach Europa-Park by public transport, take a train to Ringsheim/Europa-Park and change to a bus for the main entrance. The guide lists bus lines 7231, 570 and 572 from Ringsheim or Herbolzheim. Check the timetable for your station and date.",
+        "url": "https://www.europapark.de/en/travelling-europa-park-resort-bus-and-train"
+      },
+      {
+        "id": "rail-groups",
+        "title": "Travelling to the Europa-Park Resort by bus and train",
+        "score": 0.40502,
+        "passage": "Groups of more than ten people travelling by bus from Ringsheim or Herbolzheim to the park must book at least three working days ahead using the bus operator's form.",
+        "url": "https://www.europapark.de/en/travelling-europa-park-resort-bus-and-train"
+      }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "retrieved_ids": [
+      "rail-train",
+      "schools-school",
+      "rail-connections",
+      "policy-entry",
+      "hours-summer",
+      "groups-group",
+      "arrival-winter-parking",
+      "rail-groups",
+      "arrival-car",
+      "ride-60-requirements"
+    ]
+  },
+  {
+    "question": "Will Euro-Mir still be running in July 2027?",
+    "answer": "The park identifies winter 2026/27 as the final season for Euro-Mir. [ride-25-season]\nEuro-Mir is retiring after the 2026/27 winter season. [mir-retirement]",
+    "sources": [
+      {
+        "id": "ride-25-season",
+        "title": "Euro-Mir",
+        "score": 0.60087,
+        "passage": "The park identifies winter 2026/27 as the final season for Euro-Mir. The farewell notice gives the last dates of operation. The ride page also lists Baby-Switch.",
+        "url": "https://www.europapark.de/en/theme-park/attractions/euro-mir"
+      },
+      {
+        "id": "mir-retirement",
+        "title": "Goodbye, Euro-Mir!",
+        "score": 0.63493,
+        "passage": "Euro-Mir is retiring after the 2026/27 winter season. On 9 January 2027 the park expects regular ticket holders to have access until approximately 15:00, subject to weather and operations. Do not count on a regular ride after that time.",
+        "url": "https://www.europapark.de/en/theme-park/goodbye-euro-mir"
+      }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "retrieved_ids": [
+      "ride-25-season",
+      "mir-retirement",
+      "hours-summer",
+      "ride-25-profile",
+      "mir-event",
+      "pre-dates",
+      "hours-winter",
+      "winter-christmas",
+      "pre-availability",
+      "hours-hallowinter"
+    ]
+  },
+  {
+    "question": "What is the official ride duration of Poppy Towers?",
+    "answer": "The park does not give a ride duration on this page for Poppy Towers. [ride-61-profile]",
+    "sources": [
+      {
+        "id": "ride-61-profile",
+        "title": "Poppy Towers",
+        "score": 0.58884,
+        "passage": "Poppy Towers is in The Minimoys Kingdom at Europa-Park. An indoor free fall tower designed for children. The park does not give a ride duration on this page.",
+        "url": "https://www.europapark.de/en/theme-park/attractions/poppy-towers"
+      }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "retrieved_ids": [
+      "ride-61-profile",
+      "ride-61-requirements",
+      "ride-61-season",
+      "ride-61-safety",
+      "pre-availability",
+      "arrival-drop-off",
+      "tips-closing"
+    ]
+  },
+  {
+    "question": "How much is a power bank rental for a day at Europa-Park?",
+    "answer": "I couldn't find that information in the available Europa-Park guides.",
+    "sources": [],
+    "model": "gemini-3.5-flash-lite",
+    "retrieved_ids": [
+      "access-wheelchair",
+      "tickets-gate",
+      "arrival-parking",
+      "pass-annual",
+      "ride-26-profile",
+      "hours-summer",
+      "tips-smoking",
+      "mir-event",
+      "tips-cash",
+      "rail-train"
+    ]
+  },
+  {
+    "question": "Which themed area has Voltronn and how many minutes am I on it, excluding the queue?",
+    "answer": "Voltron Nevera powered by Rimac is in the Croatia themed area. [ride-86-profile]\nThe listed ride duration for Voltron Nevera powered by Rimac is 3 minutes. [ride-86-profile]",
+    "sources": [
+      {
+        "id": "ride-86-profile",
+        "title": "Voltron Nevera powered by Rimac",
+        "score": 0.45878,
+        "passage": "Voltron Nevera powered by Rimac is in the Croatia themed area at Europa-Park. A multi-launch roller coaster themed around Nikola Tesla with four launches, seven inversions and a 105-degree launch. The listed ride duration is 3 minutes. Its listed top speed is 100 km/h. The listed ride height is 32.5 m.",
+        "url": "https://www.europapark.de/en/theme-park/attractions/voltron-nevera-powered-rimac"
+      }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "retrieved_ids": [
+      "ride-86-profile",
+      "tips-single-rider",
+      "app-live",
+      "ride-86-season",
+      "ride-86-safety",
+      "ride-86-requirements",
+      "virtual-limits",
+      "arrival-drop-off"
+    ]
+  },
+  {
+    "question": "How tall do you need to be on Wodan, Bluefire and Silverstar, respectively?",
+    "answer": "WODAN - Timburcoaster has a minimum rider height of 120 cm. [ride-87-requirements]\nblue fire Megacoaster has a minimum rider height of 130 cm. [ride-93-requirements]\nSilver Star has a minimum rider height of 140 cm. [ride-70-requirements]",
+    "sources": [
+      {
+        "id": "ride-87-requirements",
+        "title": "WODAN - Timburcoaster",
+        "score": 0.49609,
+        "passage": "WODAN - Timburcoaster has a minimum age of 6 years and a minimum rider height of 120 cm. An adult must accompany a rider who is under 8 years old or shorter than 130 cm. Both minimum requirements still apply.",
+        "url": "https://www.europapark.de/en/theme-park/attractions/wodan-timburcoaster"
+      },
+      {
+        "id": "ride-93-requirements",
+        "title": "blue fire Megacoaster",
+        "score": 0.57158,
+        "passage": "blue fire Megacoaster has a minimum age of 7 years and a minimum rider height of 130 cm.",
+        "url": "https://www.europapark.de/en/theme-park/attractions/blue-fire-megacoaster"
+      },
+      {
+        "id": "ride-70-requirements",
+        "title": "Silver Star",
+        "score": 0.56468,
+        "passage": "Silver Star has a minimum age of 11 years and a minimum rider height of 140 cm.",
+        "url": "https://www.europapark.de/en/theme-park/attractions/silver-star"
+      }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "retrieved_ids": [
+      "ride-93-requirements",
+      "ride-70-requirements",
+      "ride-87-requirements",
+      "safety-fit",
+      "ride-93-profile",
+      "ride-70-profile",
+      "ride-93-safety",
+      "ride-87-profile",
+      "ride-93-season",
+      "ride-70-safety"
+    ]
+  },
+  {
+    "question": "We're going in December. Could we do the log flume, Atlantica SuperSplash or Fjord Rafting then?",
+    "answer": "Tirol Log Flume only lists summer and Halloween as operating seasons. [ride-79-season]\nTirol Log Flume is outside its listed season during December. [ride-79-season]\nAtlantica SuperSplash only lists summer and Halloween as operating seasons. [ride-6-season]\nAtlantica SuperSplash is outside its listed season during December. [ride-6-season]\nFjord-Rafting only lists summer and Halloween as operating seasons. [ride-30-season]\nFjord-Rafting is outside its listed season during December. [ride-30-season]",
+    "sources": [
+      {
+        "id": "ride-79-season",
+        "title": "Tirol Log Flume",
+        "score": 0.39897,
+        "passage": "Tirol Log Flume only lists summer and Halloween as operating seasons. It is outside its listed season during HALLOWinter and winter, including December. The ride page also lists Water fun, Baby-Switch.",
+        "url": "https://www.europapark.de/en/theme-park/attractions/tirol-log-flume"
+      },
+      {
+        "id": "ride-6-season",
+        "title": "Atlantica SuperSplash",
+        "score": 0.46126,
+        "passage": "Atlantica SuperSplash only lists summer and Halloween as operating seasons. It is outside its listed season during HALLOWinter and winter, including December. The ride page also lists Water fun.",
+        "url": "https://www.europapark.de/en/theme-park/attractions/atlantica-supersplash"
+      },
+      {
+        "id": "ride-30-season",
+        "title": "Fjord-Rafting",
+        "score": 0.62459,
+        "passage": "Fjord-Rafting only lists summer and Halloween as operating seasons. It is outside its listed season during HALLOWinter and winter, including December. The ride page also lists Water fun.",
+        "url": "https://www.europapark.de/en/theme-park/attractions/fjord-rafting"
+      }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "retrieved_ids": [
+      "ride-30-season",
+      "ride-6-season",
+      "ride-79-season",
+      "ride-30-profile",
+      "ride-30-requirements",
+      "ride-30-safety",
+      "ride-79-profile",
+      "winter-christmas",
+      "winter-exception",
+      "ride-6-profile"
+    ]
+  },
+  {
+    "question": "My child is 1.20 m tall and just turned six. On Pegasus or Arthur, do I need to sit with them?",
+    "answer": "This rider needs an adult on Pegasus. The rule applies to riders under 8 years old or shorter than 130 cm. [ride-58-requirements]\nThe rider meets the age and height thresholds to ride ARTHUR without an adult (6 years and 120 cm). [ride-2-requirements]",
+    "sources": [
+      {
+        "id": "ride-58-requirements",
+        "title": "Pegasus",
+        "score": 0.6467,
+        "passage": "Pegasus has a minimum age of 4 years and a minimum rider height of 100 cm. An adult must accompany a rider who is under 8 years old or shorter than 130 cm. Both minimum requirements still apply.",
+        "url": "https://www.europapark.de/en/theme-park/attractions/pegasus"
+      },
+      {
+        "id": "ride-2-requirements",
+        "title": "ARTHUR",
+        "score": 0.56115,
+        "passage": "ARTHUR has a minimum age of 4 years and a minimum rider height of 100 cm. An adult must accompany a rider who is under 6 years old or shorter than 120 cm. Both minimum requirements still apply.",
+        "url": "https://www.europapark.de/en/theme-park/attractions/arthur"
+      }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "retrieved_ids": [
+      "ride-58-requirements",
+      "ride-2-requirements",
+      "safety-limits",
+      "ride-58-profile",
+      "ride-58-safety",
+      "family-pushchairs",
+      "ride-2-safety",
+      "ride-2-profile",
+      "ride-58-season",
+      "ride-2-season",
+      "ride-25-requirements",
+      "ride-26-requirements"
+    ]
+  },
+  {
+    "question": "We need a pram for our toddler and somewhere to store our luggage. Where should we go?",
+    "answer": "Hire a pushchair or stroller at the main entrance or hotel parking entrance. [family-pushchairs]\nLuggage storage is available in a limited number of lockers at the main entrance. [tips-lockers]",
+    "sources": [
+      {
+        "id": "family-pushchairs",
+        "title": "Family day out at Europa-Park",
+        "score": 0.57528,
+        "passage": "Hire a pushchair or stroller at the main entrance or hotel parking entrance. The child must be able to sit upright. The park lists a €5 hire charge and €50 deposit as of December 2026.",
+        "url": "https://www.europapark.de/en/theme-park/tickets-offers/family-day-out-europa-park"
+      },
+      {
+        "id": "tips-lockers",
+        "title": "Tips for your Europa-Park visit",
+        "score": 0.63595,
+        "passage": "Luggage storage is available in a limited number of lockers at the main entrance. As checked in December 2026, the small size (36 × 35 × 57 cm) costs €1 and the large size (92 × 55 × 80 cm) costs €4. Each extra opening costs €1. Check current charges on site.",
+        "url": "https://www.europapark.de/en/theme-park/info/plan-your-visit/tips-your-europa-park-visit"
+      }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "retrieved_ids": [
+      "family-pushchairs",
+      "tips-lockers",
+      "access-toilet",
+      "arrival-motorhome",
+      "shops-delivery",
+      "access-priority",
+      "arrival-bike",
+      "tips-swap",
+      "safety-cameras",
+      "ride-52-safety"
+    ]
+  },
+  {
+    "question": "Is Wodan on the virtual queue list, and can I shift my assigned slot to a later time?",
+    "answer": "WODAN is on the VirtualLine guide list. [virtual-rides]\nYou cannot move the assigned time. [virtual-limits]",
+    "sources": [
+      {
+        "id": "virtual-rides",
+        "title": "VirtualLine at Europa-Park",
+        "score": 0.35317,
+        "passage": "The VirtualLine guide lists blue fire, Pirates in Batavia, Poseidon, Voletarium, Voltron and WODAN, plus Euro-Mir on its historical list. Check the app's VirtualLine filter on the day. The list does not guarantee a slot.",
+        "url": "https://www.europapark.de/en/theme-park/info/plan-your-visit/virtualline-europa-park"
+      },
+      {
+        "id": "virtual-limits",
+        "title": "VirtualLine at Europa-Park",
+        "score": 0.50374,
+        "passage": "Each ticket can join only one VirtualLine queue at a time. You may cancel in the app but cannot move the assigned time. Late arrivals lose the slot and must queue again.",
+        "url": "https://www.europapark.de/en/theme-park/info/plan-your-visit/virtualline-europa-park"
+      }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "retrieved_ids": [
+      "virtual-limits",
+      "virtual-rides",
+      "virtual-booking",
+      "tips-picnic",
+      "virtual-capacity",
+      "ride-87-safety",
+      "tickets-hotels",
+      "virtual-tickets",
+      "ride-87-season",
+      "ride-87-profile",
+      "tips-single-rider",
+      "arrival-barrier"
+    ]
+  },
+  {
+    "question": "There are 15 of us coming by train to Ringsheim. Which buses go to the park and how early must we book?",
+    "answer": "The guide lists bus lines 7231, 570 and 572 from Ringsheim or Herbolzheim. [rail-train]\nGroups of more than ten people travelling by bus from Ringsheim or Herbolzheim to the park must book at least three working days ahead using the bus operator's form. [rail-groups]",
+    "sources": [
+      {
+        "id": "rail-train",
+        "title": "Travelling to the Europa-Park Resort by bus and train",
+        "score": 0.87128,
+        "passage": "To reach Europa-Park by public transport, take a train to Ringsheim/Europa-Park and change to a bus for the main entrance. The guide lists bus lines 7231, 570 and 572 from Ringsheim or Herbolzheim. Check the timetable for your station and date.",
+        "url": "https://www.europapark.de/en/travelling-europa-park-resort-bus-and-train"
+      },
+      {
+        "id": "rail-groups",
+        "title": "Travelling to the Europa-Park Resort by bus and train",
+        "score": 0.37364,
+        "passage": "Groups of more than ten people travelling by bus from Ringsheim or Herbolzheim to the park must book at least three working days ahead using the bus operator's form.",
+        "url": "https://www.europapark.de/en/travelling-europa-park-resort-bus-and-train"
+      }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "retrieved_ids": [
+      "rail-train",
+      "rail-groups",
+      "rail-connections",
+      "pre-dates",
+      "pre-availability",
+      "arrival-winter-parking",
+      "policy-entry",
+      "arrival-car",
+      "winter-exception",
+      "hours-summer"
+    ]
+  },
+  {
+    "question": "I mean Euromir, not Euro Tower. Is a trip on it possible in summer 2027?",
+    "answer": "Euro-Mir is retiring after the 2026/27 winter season. [mir-retirement]",
+    "sources": [
+      {
+        "id": "mir-retirement",
+        "title": "Goodbye, Euro-Mir!",
+        "score": 0.46447,
+        "passage": "Euro-Mir is retiring after the 2026/27 winter season. On 9 January 2027 the park expects regular ticket holders to have access until approximately 15:00, subject to weather and operations. Do not count on a regular ride after that time.",
+        "url": "https://www.europapark.de/en/theme-park/goodbye-euro-mir"
+      }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "retrieved_ids": [
+      "ride-26-season",
+      "ride-25-season",
+      "ride-26-profile",
+      "hours-summer",
+      "tickets-gate",
+      "pre-dates",
+      "mir-retirement",
+      "ride-25-profile",
+      "mir-event",
+      "tips-smoking"
+    ]
+  },
+  {
+    "question": "How long am I actually on Poppy Tower, without the line?",
+    "answer": "The park does not publish a ride duration on the Poppy Towers page. [ride-61-profile]",
+    "sources": [
+      {
+        "id": "ride-61-profile",
+        "title": "Poppy Towers",
+        "score": 0.52705,
+        "passage": "Poppy Towers is in The Minimoys Kingdom at Europa-Park. An indoor free fall tower designed for children. The park does not give a ride duration on this page.",
+        "url": "https://www.europapark.de/en/theme-park/attractions/poppy-towers"
+      }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "retrieved_ids": [
+      "ride-61-profile",
+      "ride-61-requirements",
+      "ride-61-season",
+      "ride-61-safety",
+      "arrival-drop-off",
+      "tips-closing",
+      "virtual-capacity",
+      "access-routes"
+    ]
+  },
+  {
+    "question": "My phone is almost flat. What would it cost to hire a portable charger for the afternoon?",
+    "answer": "I couldn't find that information in the available Europa-Park guides.",
+    "sources": [],
+    "model": "gemini-3.5-flash-lite",
+    "retrieved_ids": [
+      "family-pushchairs",
+      "access-toilet",
+      "arrival-ev",
+      "arrival-parking",
+      "shops-delivery",
+      "tips-lockers",
+      "arrival-reserved",
+      "access-wheelchair",
+      "app-mobile",
+      "tickets-admission"
+    ]
+  }
+]

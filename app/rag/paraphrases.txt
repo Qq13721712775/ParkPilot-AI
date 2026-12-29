@@ -1,0 +1,40 @@
+I don't want to lug a backpack around. Can I stash it somewhere?|tips-lockers
+Where can I put a suitcase when I get there?|tips-lockers
+I left my keys somewhere in the park yesterday. Who should I contact?|lost-report
+I can't find my little boy. Where would staff take him?|family-lost-child
+I need a buggy for a toddler. Are they for rent near the gate?|family-pushchairs
+Is there a baby changing room in Italy?|tips-baby-change
+Can my partner and I take turns without both queueing while the other watches the kids?|family-swap
+Any place to spread out our packed lunch?|tips-picnic
+Are there any places offering gluten free food?|mille-food
+Where's the place that sends dinner down rails?|foodloop-food
+Can I bring a dog if I keep it on a lead?|policy-dogs
+I'll be travelling without a car. Which station should I get off at?|rail-train
+My friend is just dropping me off, where should he pull over?|arrival-drop-off
+Where can I plug in my EV?|arrival-ev
+How do I get back in if I pop out to the car?|policy-return
+My kid turns 12 today, does she need to pay for a ticket?|tickets-birthday
+Are we allowed to vape wherever we like?|tips-smoking
+Can I wear my GoPro on the ride?|safety-cameras
+Can I reserve a place in a virtual queue from home?|virtual-booking
+What if I show up late for my virtual line time?|virtual-limits
+Do I have to use my phone to queue for rides?|virtual-capacity
+Which rides let me queue separately if I'm travelling solo?|tips-single-rider
+Are you open on Christmas Day 2027?|winter-christmas
+When do the gates open on a summer morning in 2027?|hours-summer
+What's happening to Euromir after winter 26/27?|mir-retirement
+Can we ride the log flume in January?|ride-79-season
+Does Blue Fire have a seat I can try before joining the queue?|ride-93-safety
+I'm 1.96 metres tall. Would Euro Mir be an issue?|ride-25-requirements
+My eight year old is 1.29 m. Are they big enough for Voltron Nevera?|ride-86-requirements
+Do I have to sit with my daughter on the Arthur ride? She is five.|ride-2-requirements
+How much time does the actual ride on Poppy Towers take, excluding the line?|ride-61-profile
+I meant Silver Star, not the Euro Tower. Where is it?|ride-70-profile
+Which lands are Wodan, Bluefire and Eurosat in?|ride-87-profile ride-93-profile ride-27-profile
+Is Atlantica running around Christmas? And what about Fjord Rafting?|ride-6-season ride-30-season
+Would a 110cm kid need an adult on Pegasus and Arthur?|ride-58-requirements ride-2-requirements
+Where are the lockers and can I rent a wheelchair too?|tips-lockers access-wheelchair
+Where's Voltron and what is the minimum height for it?|ride-86-profile ride-86-requirements
+Is Wodan part of Virtual Line? Can I cancel my place?|virtual-rides virtual-limits
+What are the minimum ages and heights for Silverstar, Voltronn and bluefire?|ride-70-requirements ride-86-requirements ride-93-requirements
+Can I take the train there and store my luggage at the entrance?|rail-train tips-lockers

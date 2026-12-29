@@ -1,0 +1,192 @@
+[
+  {
+    "question": "Which areas are Silver Star, Voltron and WODAN in?",
+    "passages": [
+      {
+        "id": "ride-70-profile",
+        "score": 0.4915,
+        "text": "Silver Star is in the Monaco themed area at Europa-Park. A steel roller coaster that combines a tall drop and high speed with moments of airtime. The listed ride duration is 3 minutes. Its listed top speed is 130 km/h. The listed ride height is 73 m.",
+        "url": "https://www.europapark.de/en/theme-park/attractions/silver-star",
+        "topic": "profile",
+        "title": "Silver Star",
+        "checked": "2026-12-27",
+        "document": "ride-70",
+        "ride_key": 70
+      },
+      {
+        "id": "ride-86-profile",
+        "score": 0.4202,
+        "text": "Voltron Nevera powered by Rimac is in the Croatia themed area at Europa-Park. A multi-launch roller coaster themed around Nikola Tesla with four launches, seven inversions and a 105-degree launch. The listed ride duration is 3 minutes. Its listed top speed is 100 km/h. The listed ride height is 32.5 m.",
+        "ride_key": 86,
+        "url": "https://www.europapark.de/en/theme-park/attractions/voltron-nevera-powered-rimac",
+        "topic": "profile",
+        "title": "Voltron Nevera powered by Rimac",
+        "checked": "2026-12-27",
+        "document": "ride-86"
+      },
+      {
+        "id": "ride-87-profile",
+        "score": 0.2857,
+        "text": "WODAN - Timburcoaster is in the Iceland themed area at Europa-Park. A wooden roller coaster with repeated moments of airtime. Its track crosses the paths of blue fire and Atlantica SuperSplash. The listed ride duration is 2 minutes 30 seconds. Its listed top speed is 100 km/h. The listed ride height is 40 m.",
+        "title": "WODAN - Timburcoaster",
+        "url": "https://www.europapark.de/en/theme-park/attractions/wodan-timburcoaster",
+        "checked": "2026-12-27",
+        "ride_key": 87,
+        "topic": "profile",
+        "document": "ride-87"
+      }
+    ]
+  },
+  {
+    "question": "Can a six-year-old child who is 115 cm tall ride ARTHUR and Pegasus alone?",
+    "passages": [
+      {
+        "id": "ride-58-requirements",
+        "score": 0.6862,
+        "text": "Pegasus has a minimum age of 4 years and a minimum rider height of 100 cm. An adult must accompany a rider who is under 8 years old or shorter than 130 cm. Both minimum requirements still apply.",
+        "url": "https://www.europapark.de/en/theme-park/attractions/pegasus",
+        "title": "Pegasus",
+        "document": "ride-58",
+        "checked": "2026-12-27",
+        "ride_key": 58,
+        "topic": "requirements"
+      },
+      {
+        "id": "ride-2-requirements",
+        "score": 0.6558,
+        "text": "ARTHUR has a minimum age of 4 years and a minimum rider height of 100 cm. An adult must accompany a rider who is under 6 years old or shorter than 120 cm. Both minimum requirements still apply.",
+        "topic": "requirements",
+        "url": "https://www.europapark.de/en/theme-park/attractions/arthur",
+        "checked": "2026-12-27",
+        "document": "ride-2",
+        "title": "ARTHUR",
+        "ride_key": 2
+      },
+      {
+        "id": "ride-58-profile",
+        "score": 0.479,
+        "text": "Pegasus is in the Greece themed area at Europa-Park. A family roller coaster themed around the winged horse of Greek mythology, with carriages designed for children. The listed ride duration is 2 minutes 11 seconds. Its listed top speed is 65 km/h. The listed ride height is 13 m.",
+        "document": "ride-58",
+        "ride_key": 58,
+        "url": "https://www.europapark.de/en/theme-park/attractions/pegasus",
+        "topic": "profile",
+        "title": "Pegasus",
+        "checked": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "question": "Can I use VirtualLine for Wodan?",
+    "passages": [
+      {
+        "id": "virtual-rides",
+        "score": 0.4788,
+        "text": "The VirtualLine guide lists blue fire, Pirates in Batavia, Poseidon, Voletarium, Voltron and WODAN, plus Euro-Mir on its historical list. Check the app's VirtualLine filter on the day. The list does not guarantee a slot.",
+        "url": "https://www.europapark.de/en/theme-park/info/plan-your-visit/virtualline-europa-park",
+        "document": "virtual",
+        "title": "VirtualLine at Europa-Park",
+        "ride_key": 0,
+        "topic": "rides",
+        "checked": "2026-12-27"
+      },
+      {
+        "id": "virtual-booking",
+        "score": 0.5018,
+        "text": "VirtualLine is a free virtual queue in the Europa-Park & Rulantica app. Inside the open park, enable location access, choose a participating ride and reserve the next available time window. Show the virtual ticket at the VirtualLine entrance on time.",
+        "url": "https://www.europapark.de/en/theme-park/info/plan-your-visit/virtualline-europa-park",
+        "ride_key": 0,
+        "topic": "booking",
+        "document": "virtual",
+        "checked": "2026-12-27",
+        "title": "VirtualLine at Europa-Park"
+      },
+      {
+        "id": "virtual-tickets",
+        "score": 0.4892,
+        "text": "To use VirtualLine, scan a paper admission ticket or link digital tickets or a ResortPass from MackOne. A group can add up to ten tickets in the app. The app groups reservations for the same attraction.",
+        "title": "VirtualLine at Europa-Park",
+        "ride_key": 0,
+        "document": "virtual",
+        "checked": "2026-12-27",
+        "url": "https://www.europapark.de/en/theme-park/info/plan-your-visit/virtualline-europa-park",
+        "topic": "tickets"
+      }
+    ]
+  },
+  {
+    "question": "Where should I leave my suitcase?",
+    "passages": [
+      {
+        "id": "tips-lockers",
+        "score": 0.591,
+        "text": "Luggage storage is available in a limited number of lockers at the main entrance. As checked in December 2026, the small size (36 × 35 × 57 cm) costs €1 and the large size (92 × 55 × 80 cm) costs €4. Each extra opening costs €1. Check current charges on site.",
+        "ride_key": 0,
+        "document": "tips",
+        "url": "https://www.europapark.de/en/theme-park/info/plan-your-visit/tips-your-europa-park-visit",
+        "title": "Tips for your Europa-Park visit",
+        "checked": "2026-12-27",
+        "topic": "lockers"
+      },
+      {
+        "id": "arrival-motorhome",
+        "score": 0.2211,
+        "text": "Caravans and motorhomes over 5.50 metres long should use the Day Camper area beside Silver Lake City, behind overflow car park 8. Ask staff on arrival. Overnight stays require a separate arrangement.",
+        "title": "Arrival at Europa-Park",
+        "topic": "motorhome",
+        "checked": "2026-12-27",
+        "document": "arrival",
+        "ride_key": 0,
+        "url": "https://www.europapark.de/en/theme-park/info/plan-your-visit/arrival-europa-park"
+      },
+      {
+        "id": "lost-collection",
+        "score": 0.2549,
+        "text": "Found items can be collected by appointment or sent as an insured parcel at the visitor's expense. The resort states a maximum holding period of six months.",
+        "topic": "collection",
+        "checked": "2026-12-27",
+        "url": "https://www.europapark.de/en/info/contact/report-lost-property-found-items",
+        "document": "lost",
+        "title": "Report lost property & found items",
+        "ride_key": 0
+      }
+    ]
+  },
+  {
+    "question": "Are Atlantica, Fjord-Rafting and Tirol Log Flume open in December?",
+    "passages": [
+      {
+        "id": "ride-30-season",
+        "score": 0.6459,
+        "text": "Fjord-Rafting only lists summer and Halloween as operating seasons. It is outside its listed season during HALLOWinter and winter, including December. The ride page also lists Water fun.",
+        "title": "Fjord-Rafting",
+        "url": "https://www.europapark.de/en/theme-park/attractions/fjord-rafting",
+        "topic": "season",
+        "ride_key": 30,
+        "checked": "2026-12-27",
+        "document": "ride-30"
+      },
+      {
+        "id": "ride-79-season",
+        "score": 0.5504,
+        "text": "Tirol Log Flume only lists summer and Halloween as operating seasons. It is outside its listed season during HALLOWinter and winter, including December. The ride page also lists Water fun, Baby-Switch.",
+        "ride_key": 79,
+        "checked": "2026-12-27",
+        "title": "Tirol Log Flume",
+        "url": "https://www.europapark.de/en/theme-park/attractions/tirol-log-flume",
+        "topic": "season",
+        "document": "ride-79"
+      },
+      {
+        "id": "ride-6-season",
+        "score": 0.5004,
+        "text": "Atlantica SuperSplash only lists summer and Halloween as operating seasons. It is outside its listed season during HALLOWinter and winter, including December. The ride page also lists Water fun.",
+        "url": "https://www.europapark.de/en/theme-park/attractions/atlantica-supersplash",
+        "ride_key": 6,
+        "title": "Atlantica SuperSplash",
+        "topic": "season",
+        "checked": "2026-12-27",
+        "document": "ride-6"
+      }
+    ]
+  }
+]

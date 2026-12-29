@@ -1,0 +1,11 @@
+__pycache__
+**/__pycache__
+*.pyc
+.env*
+.git
+chroma_db
+node_modules
+evaluation
+*.log
+.venv
+*.pem

@@ -1,0 +1,28 @@
+We're two grown-ups with a small child. Is there a way we can swap over instead of waiting twice?|family-swap
+Do I have to go back to the entrance for a cash machine?|tips-cash
+My son turns twelve on the date of our trip. Should we bring proof of age for free entry?|tickets-birthday
+If the scanner can't read my number plate, how do I get out of the car park?|arrival-barrier
+Will I lose my reservation if I'm ten minutes late for VirtualLine?|virtual-limits
+How many admission passes can I link for our group in VirtualLine?|virtual-tickets
+I'm looking for a list of the Single Rider queues, not VirtualLine.|tips-single-rider
+Where could I leave my travel bag and how much would a big locker cost?|tips-lockers
+We have a guide dog. Does the park say anything about assistance dogs?|access-assistance
+Is there anywhere to sit down with the sandwiches we brought from home?|tips-picnic
+Does wind affect operations even if the park is open?|policy-closure
+What do I pay extra if I buy admission at the gate?|tickets-gate
+How do I get from Herbolzheim to the main gate by bus?|rail-train
+Do I have to use a two day ticket on consecutive days?|tickets-two-days
+Where do I rent a stroller, and can I get online for free with wifi?|family-pushchairs tips-wifi
+Can I leave for 15 minutes to fetch my coat from the car, then come back in?|policy-return
+What country is the old Ghost Castle in and what is its current name?|ride-13-profile
+Can our four year old go on Jim Knopf without us?|ride-34-requirements
+Is a 99 cm child too small for the log flume and the fjord rafting ride?|ride-79-requirements ride-30-requirements
+How many times does Voltron turn you upside down and how quick is it?|ride-86-profile
+I'd like the minimum age as well as the minimum height for Silver Star and Wodan.|ride-70-requirements ride-87-requirements
+Tell me about the light and sound effects in Castello dei Medici.|ride-13-safety
+We're going for Christmas, can we still do the Tirol water ride and Atlantica SuperSplash?|ride-79-season ride-6-season
+Whereabouts are Poseidon, Pegasus and the Swiss Bob Run?|ride-89-profile ride-58-profile ride-76-profile
+What do the rules say for a 130cm kid on Voltronn?|ride-86-requirements
+Will I be able to ride Euro Mir at Easter 2027 or has it retired by then?|mir-retirement
+Which is faster, Silverstar or Blue Fire?|ride-70-profile ride-93-profile
+Do we know the length of the ride on Poppy Tower in minutes?|ride-61-profile

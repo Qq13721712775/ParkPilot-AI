@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.log
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+chroma_db/
+.ipynb_checkpoints/
+data/EuropaPark_Data.zip
+data/Processed_Data/
+data/Models/

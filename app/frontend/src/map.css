@@ -1,0 +1,53 @@
+dialog.mapPage[open]{display:grid;grid-template-columns:clamp(350px,33vw,494px) minmax(0,1fr);grid-template-rows:64px minmax(0,1fr);width:100vw;max-width:100vw;overflow:hidden}
+.mapTop{display:flex;align-items:center;justify-content:space-between;grid-column:1/-1;padding:0 23px;border-bottom:1px solid var(--line);background:#fffefa;z-index:2}
+.mapTop b{font-size:17px}.mapTop span{font-weight:400;font-size:14px}
+.mapPanel{padding:25px;overflow:auto;overscroll-behavior:contain;box-shadow:3px 0 12px #2c4f3715;z-index:1}
+.mapPanel h2{font-size:30px}.mapPanel p{font-size:14px}.mapPanel .rideList{margin-top:12px}
+.mapPanel .search{position:sticky;top:-25px;background:#fffefa;z-index:1}
+.mapPanel .totals{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}
+.mapPanel .stop{cursor:pointer;margin:0 -9px;padding:13px 9px;gap:7px}
+.mapPanel .stop:hover,.mapPanel .stop.chosen{background:#e8f3e9;border-radius:10px}
+.mapPanel .stop.chosen .number{background:#c85525}
+.mapPanel .stop strong{font-size:15px}
+.mapPanel .tripHead{margin-top:13px}
+.cartography{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse,#edf1cd 23%,#d6e7c1 62%,#c0deaf)}
+.playing .cartography{grid-column:1/-1}
+.parkArt{width:100%;height:100%;display:block;touch-action:none;cursor:grab;text-anchor:middle;user-select:none}
+.parkArt:active{cursor:grabbing}
+.district{fill:#506e4d;font-size:10px;letter-spacing:2px;font-weight:800;paint-order:stroke;stroke:#e9f1db;stroke-width:3px}
+.mapPin{cursor:pointer}.pinDot{filter:drop-shadow(0 2px 2px #22433144)}
+.mapPin:hover .pinDot,.mapPin:focus-visible .pinDot,.mapPin.selected .pinDot{fill:#da581f;stroke:#fffbcf}
+.pinName{fill:#153d31;font-weight:800;font-size:13px;paint-order:stroke;stroke:#fffef6;stroke-linejoin:round;stroke-width:4px}
+.mapTools,.north,.playbar,.mapCard,.previewInfo{position:absolute;z-index:1;background:var(--paper);border:1px solid #536e4f26;border-radius:16px;box-shadow:0 4px 18px #26453724}
+.north{top:16px;right:16px;display:grid;justify-items:center;gap:1px;font-size:11px;font-weight:800;padding:6px 10px 9px}
+.mapTools{top:82px;right:16px;display:grid;overflow:hidden}
+.mapTools button{padding:11px;border-radius:0}
+.mapTools button+button{border-top:1px solid var(--line)}
+.mapTools svg{width:18px;height:18px}
+.mapCard,.previewInfo{top:16px;left:16px;width:min(306px,calc(100% - 90px));padding:16px;font-size:14px}
+.mapCard h3{font:530 23px/1.1 var(--serif);margin:4px 15px 12px 0}
+.mapCard .icon{position:absolute;top:7px;right:6px}
+.mapCard .specs{display:flex;justify-content:space-between;padding:9px 0;border-block:1px solid var(--line);margin:8px 0;font-size:12px;color:#506e65}
+.specs b{display:block;font-size:14px;color:var(--green);margin-top:3px}
+.mapCard .spread{margin-top:13px;font-size:13px}
+.mapCard .primary{font-size:13px;padding:9px 13px}
+.blocked{color:#a6411c;font-weight:600}.estimate{color:var(--green);font-weight:650}
+.credits{position:absolute;bottom:0;right:0;font-size:10px;background:#fffdf0dc;padding:2px 6px}
+.previewInfo strong{display:block;margin:4px 0;font-size:18px}
+.playbar{bottom:28px;left:50%;transform:translateX(-50%);display:flex;align-items:center;padding:7px;gap:5px;width:min(510px,96%);border-radius:36px}
+.playbar input{flex:1;min-width:0}
+.playbar button{min-width:34px;padding:7px}
+.playbar .primary{width:38px;height:38px}
+@media(max-width:980px){.mapCard{top:auto;bottom:21px;left:10px;width:min(315px,calc(100% - 20px));padding:12px}.mapCard h3{font-size:18px;margin:3px 16px 6px 0}.mapCard .specs{padding:5px 0;margin:5px 0}.mapCard .spread{margin-top:6px}.mapTop span{display:none}}
+@media(max-width:760px){
+dialog.mapPage[open]{grid-template-columns:1fr;grid-template-rows:53px minmax(0,57fr) minmax(0,43fr)}
+dialog.mapPage.playing[open]{grid-template-rows:53px minmax(0,1fr)}
+.cartography{grid-row:2}
+.mapPanel{grid-row:3;padding:16px 18px}.mapPanel .search{top:-16px}
+.mapPanel h2{font-size:25px}.mapTop{padding:0 9px}.mapTop b{display:none}
+.mapTools,.north{right:8px}.north{top:8px}.mapTools{top:68px}.mapTools button{padding:9px}
+.mapTop button{font-size:13px;padding:9px 11px}
+.previewInfo{top:8px;left:8px;font-size:12px}
+.previewInfo strong{font-size:15px}
+}
+@media(max-height:520px){.mapCard{max-height:80%;overflow:auto}.mapTools{top:8px}.north{display:none}}

@@ -1,0 +1,5 @@
+The official Europa-Park & Rulantica app shows current waiting times, the next show times and daily opening information during a visit. These live readings are separate from an advance estimate.
+
+Enable GPS to navigate with the park app. The map shows nearby places, and the heart icon saves favourite rides, restaurants and shows.
+
+The official app lets visitors buy and display admission, event and parking tickets on their phones.

@@ -1,0 +1,9 @@
+VirtualLine is a free virtual queue in the Europa-Park & Rulantica app. Inside the open park, enable location access, choose a participating ride and reserve the next available time window. Show the virtual ticket at the VirtualLine entrance on time.
+
+To use VirtualLine, scan a paper admission ticket or link digital tickets or a ResortPass from MackOne. A group can add up to ten tickets in the app. The app groups reservations for the same attraction.
+
+Each ticket can join only one VirtualLine queue at a time. You may cancel in the app but cannot move the assigned time. Late arrivals lose the slot and must queue again.
+
+VirtualLine slots can run out or be unavailable on a given ride. Try again later or join the ordinary queue. A smartphone with the park app is required for the virtual option.
+
+The VirtualLine guide lists blue fire, Pirates in Batavia, Poseidon, Voletarium, Voltron and WODAN, plus Euro-Mir on its historical list. Check the app's VirtualLine filter on the day. The list does not guarantee a slot.

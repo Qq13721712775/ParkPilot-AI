@@ -1,0 +1,36 @@
+ride_key,Morning,Midday,Afternoon,IQR,Weekend gap,Attraction,Group,Hierarchy
+2,31.474,29.754,30.289,10.0,4.03,ARTHUR,Higher demand,0
+4,21.711,18.28,17.503,10.0,3.443,Alpine Express 'Enzian',Higher demand,0
+5,4.78,4.827,4.884,0.0,0.623,Arena of Football - Be Part of It!,Lower demand,1
+6,8.326,13.613,17.474,24.0,3.413,Atlantica SuperSplash,Higher demand,0
+7,2.874,1.874,1.615,0.0,0.682,Atlantis Adventure,Lower demand,1
+9,6.531,7.669,6.489,5.0,1.636,Ba-a-a Express,Lower demand,1
+13,2.294,1.869,1.846,0.0,0.493,Castello dei Medici,Lower demand,1
+17,4.294,4.497,4.469,0.0,0.592,Dancing Dingie,Lower demand,1
+25,26.336,17.908,11.845,15.0,3.237,Euro-Mir,Higher demand,0
+26,10.48,9.099,9.288,5.0,-0.21,Euro-Tower,Lower demand,1
+27,38.506,29.353,26.667,10.0,4.932,Eurosat - CanCan Coaster,Higher demand,0
+30,9.302,14.672,16.017,15.0,4.868,Fjord-Rafting,Higher demand,0
+32,7.988,9.405,9.301,10.0,1.797,GRAND PRIX EDventure,Lower demand,1
+34,2.666,2.983,2.623,4.0,1.005,Jim Button – Journey through Morrowland,Lower demand,1
+35,1.922,3.273,3.822,4.0,1.821,Josefina’s Magical Imperial Journey,Lower demand,1
+38,4.84,4.84,4.84,0.0,0.1,Kolumbusjolle,Lower demand,1
+45,1.011,1.0,1.0,0.0,0.024,Madame Freudenreich Curiosités,Lower demand,1
+46,33.6,21.929,19.111,15.0,2.003,Matterhorn-Blitz,Higher demand,0
+52,1.632,1.805,1.793,0.0,0.037,Old Mac Donald's Tractor Fun,Lower demand,1
+58,17.806,10.329,10.034,10.0,0.08,Pegasus,Lower demand,1
+60,15.097,14.751,11.663,10.0,2.739,Pirates in Batavia,Lower demand,0
+61,4.79,4.92,4.943,0.0,0.519,Poppy Towers,Lower demand,1
+70,31.431,21.783,21.668,15.0,4.832,Silver Star,Higher demand,0
+74,6.465,8.797,9.538,5.0,2.482,Snorri Touren,Lower demand,1
+76,32.243,24.349,23.329,15.0,1.469,Swiss Bob Run,Higher demand,0
+79,6.434,9.69,10.687,14.0,3.258,Tirol Log Flume,Lower demand,0
+81,4.825,4.897,4.911,0.0,0.276,Vienna Wave Swing - 'Glückspilz',Lower demand,1
+82,4.477,4.744,4.814,0.0,0.465,Vindjammer,Lower demand,1
+84,39.143,19.886,21.386,20.0,4.389,Voletarium,Higher demand,0
+85,15.777,14.246,11.606,10.0,2.852,Volo da Vinci,Lower demand,0
+86,45.948,37.874,35.445,15.0,7.427,Voltron Nevera powered by Rimac,Higher demand,0
+87,35.287,33.879,31.739,15.0,5.21,WODAN - Timburcoaster,Higher demand,0
+89,16.598,17.653,16.223,29.0,5.74,Water rollercoaster Poseidon,Higher demand,0
+90,1.08,1.24,1.851,0.0,0.142,Whale Adventures - Northern Lights,Lower demand,1
+93,32.168,27.977,26.864,15.0,5.441,blue fire Megacoaster,Higher demand,0

@@ -1,0 +1,190 @@
+﻿case,turn,message,agent_calls,tools,fallback,pending,stops,bookmarked,answer,evidence
+preferences,1,I only have six hours.,plan_itinerary,,False,datetime,0,False,What date and time would you like to start? You can say 'tomorrow at opening'.,
+preferences,2,"July 15th, 2027 at 10am.",plan_itinerary,,False,preference,0,False,Do you have any must-visit rides? Name them or choose Maximise rides.,
+preferences,3,Whatever you recommend.,,search_park predict_wait plan_itinerary,False,,21,False,"2027-07-15 · Confirmed opening hours · 09:00 to at least 18:00 (park time).
+21 stops in about 336 minutes including the return walk. Start at Main entrance at 10:00.
+1. 10:05 Euro-Tower — walk 5 min, queue ~7 min, visit 7 min, finish 10:19.
+2. 10:21 Jim Button – Journey through Morrowland — walk 2 min, queue ~2 min, visit 6 min, finish 10:29.
+7. 11:20 Poppy Towers — walk 5 min, queue ~6 min, visit 8 min, finish 11:34. Ride duration estimated at 5 min.
+Full order: Euro-Tower → Jim Button – Journey through Morrowland → Dancing Dingie → Ba-a-a Express → Old Mac Donald's Tractor Fun → Arena of Football - Be Part of It! → Poppy Towers → Vienna Wave Swing - 'Glückspilz' → Kolumbusjolle → Josefina’s Magical Imperial Journey → Vindjammer → Whale Adventures - Northern Lights → Snorri Touren → Pirates in Batavia → GRAND PRIX EDventure → Atlantis Adventure → Pegasus → Madame Freudenreich Curiosités → Castello dei Medici → Volo da Vinci → Voletarium.
+Walk 2 min back to the entrance by about 15:36.
+Time available: 360 min. Totals in minutes: 68 walking (3997 m), 118 queuing, 150 on visits, 0 on breaks, 13 reserved for delays and 11 spare. No further ride fits into this order with the return and reserve included.
+Queue times are estimates. Longer queues can delay the return.",ride-5-profile ride-7-profile ride-9-profile ride-13-profile ride-17-profile ride-26-profile ride-32-profile ride-34-profile ride-35-profile ride-38-profile ride-45-profile ride-52-profile ride-58-profile ride-60-profile ride-61-profile ride-74-profile ride-81-profile ride-82-profile ride-84-profile ride-85-profile ride-90-profile
+preferences,4,"Actually, make Voltron a must, and avoid all water rides.",,search_park predict_wait plan_itinerary,False,,19,False,"2027-07-15 · Confirmed opening hours · 09:00 to at least 18:00 (park time).
+19 stops in about 328 minutes including the return walk. The route covers 1 of 1 named visits. Start at Main entrance at 10:00.
+1. 10:05 Euro-Tower — walk 5 min, queue ~7 min, visit 7 min, finish 10:19.
+2. 10:21 Jim Button – Journey through Morrowland — walk 2 min, queue ~2 min, visit 6 min, finish 10:29.
+7. 11:20 Poppy Towers — walk 5 min, queue ~6 min, visit 8 min, finish 11:34. Ride duration estimated at 5 min.
+15. 13:30 Voltron Nevera powered by Rimac — walk 2 min, queue ~44 min, visit 6 min, finish 14:20.
+Full order: Euro-Tower → Jim Button – Journey through Morrowland → Dancing Dingie → Ba-a-a Express → Old Mac Donald's Tractor Fun → Arena of Football - Be Part of It! → Poppy Towers → Vienna Wave Swing - 'Glückspilz' → Kolumbusjolle → Josefina’s Magical Imperial Journey → Vindjammer → Snorri Touren → GRAND PRIX EDventure → Atlantis Adventure → Voltron Nevera powered by Rimac → Pegasus → Madame Freudenreich Curiosités → Castello dei Medici → Volo da Vinci.
+Walk 4 min back to the entrance by about 15:28.
+Time available: 360 min. Totals in minutes: 63 walking (3789 m), 136 queuing, 129 on visits, 0 on breaks, 13 reserved for delays and 19 spare. No further ride fits into this order with the return and reserve included.
+Queue times are estimates. Longer queues can delay the return.",ride-86-requirements ride-86-season ride-5-profile ride-7-profile ride-9-profile ride-13-profile ride-17-profile ride-26-profile ride-32-profile ride-34-profile ride-35-profile ride-38-profile ride-45-profile ride-52-profile ride-58-profile ride-61-profile ride-74-profile ride-81-profile ride-82-profile ride-85-profile ride-86-profile
+preferences,5,What is Silver Star like?,search_park,search_park,False,,0,False,"Silver Star is in the Monaco themed area at Europa-Park. [ride-70-profile]
+Silver Star is a steel roller coaster that combines a tall drop and high speed with moments of airtime. [ride-70-profile]
+The listed ride duration for Silver Star is 3 minutes. [ride-70-profile]
+The listed top speed for Silver Star is 130 km/h. [ride-70-profile]
+The listed ride height for Silver Star is 73 m. [ride-70-profile]",ride-70-profile
+preferences,6,Sounds good. Add it.,,search_park predict_wait plan_itinerary,False,,19,False,"2027-07-15 · Confirmed opening hours · 09:00 to at least 18:00 (park time).
+19 stops in about 338 minutes including the return walk. The route covers 2 of 2 named visits. Start at Main entrance at 10:00.
+1. 10:05 Euro-Tower — walk 5 min, queue ~7 min, visit 7 min, finish 10:19.
+2. 10:21 Castello dei Medici — walk 2 min, queue ~2 min, visit 7 min, finish 10:30.
+8. 11:31 Poppy Towers — walk 5 min, queue ~6 min, visit 8 min, finish 11:45. Ride duration estimated at 5 min.
+15. 13:28 Voltron Nevera powered by Rimac — walk 4 min, queue ~45 min, visit 6 min, finish 14:19.
+19. 15:04 Silver Star — walk 2 min, queue ~22 min, visit 6 min, finish 15:32.
+Full order: Euro-Tower → Castello dei Medici → Jim Button – Journey through Morrowland → Dancing Dingie → Ba-a-a Express → Old Mac Donald's Tractor Fun → Arena of Football - Be Part of It! → Poppy Towers → Vienna Wave Swing - 'Glückspilz' → Kolumbusjolle → Josefina’s Magical Imperial Journey → Vindjammer → Snorri Touren → GRAND PRIX EDventure → Voltron Nevera powered by Rimac → Atlantis Adventure → Madame Freudenreich Curiosités → Pegasus → Silver Star.
+Walk 6 min back to the entrance by about 15:38.
+Time available: 360 min. Totals in minutes: 62 walking (3706 m), 149 queuing, 127 on visits, 0 on breaks, 14 reserved for delays and 8 spare. No further ride fits into this order with the return and reserve included.
+Queue times are estimates. Longer queues can delay the return.",ride-70-requirements ride-70-season ride-86-requirements ride-86-season ride-5-profile ride-7-profile ride-9-profile ride-13-profile ride-17-profile ride-26-profile ride-32-profile ride-34-profile ride-35-profile ride-38-profile ride-45-profile ride-52-profile ride-58-profile ride-61-profile ride-70-profile ride-74-profile ride-81-profile ride-82-profile ride-86-profile
+preferences,7,Forget about Voltron.,,search_park predict_wait plan_itinerary,False,,20,False,"2027-07-15 · Confirmed opening hours · 09:00 to at least 18:00 (park time).
+20 stops in about 328 minutes including the return walk. The route covers 1 of 1 named visits. Start at Main entrance at 10:00.
+1. 10:05 Euro-Tower — walk 5 min, queue ~7 min, visit 7 min, finish 10:19.
+2. 10:23 Atlantis Adventure — walk 4 min, queue ~2 min, visit 9 min, finish 10:34.
+9. 12:14 Poppy Towers — walk 5 min, queue ~6 min, visit 8 min, finish 12:28. Ride duration estimated at 5 min.
+18. 14:11 Silver Star — walk 2 min, queue ~22 min, visit 6 min, finish 14:39.
+Full order: Euro-Tower → Atlantis Adventure → GRAND PRIX EDventure → Snorri Touren → Vindjammer → Josefina’s Magical Imperial Journey → Kolumbusjolle → Vienna Wave Swing - 'Glückspilz' → Poppy Towers → Arena of Football - Be Part of It! → Old Mac Donald's Tractor Fun → Ba-a-a Express → Dancing Dingie → Jim Button – Journey through Morrowland → Castello dei Medici → Madame Freudenreich Curiosités → Pegasus → Silver Star → Volo da Vinci → Voletarium.
+Walk 2 min back to the entrance by about 15:28.
+Time available: 360 min. Totals in minutes: 67 walking (4007 m), 124 queuing, 137 on visits, 0 on breaks, 14 reserved for delays and 18 spare. No further ride fits into this order with the return and reserve included.
+Queue times are estimates. Longer queues can delay the return.",ride-70-requirements ride-70-season ride-5-profile ride-7-profile ride-9-profile ride-13-profile ride-17-profile ride-26-profile ride-32-profile ride-34-profile ride-35-profile ride-38-profile ride-45-profile ride-52-profile ride-58-profile ride-61-profile ride-70-profile ride-74-profile ride-81-profile ride-82-profile ride-84-profile ride-85-profile
+preferences,8,Save this trip.,,save_trip,False,,20,True,Trip saved. You can reopen it in History under Saved.,
+preferences,9,"Actually, forget everything. Let's start again.",,,False,,0,False,Let's start a new visit. Your saved trips are unchanged.,
+scope,1,I only have six hours starting at 10 on 15 July 2027 and want to ride Voltron.,plan_itinerary,search_park predict_wait plan_itinerary,False,,20,False,"2027-07-15 · Confirmed opening hours · 09:00 to at least 18:00 (park time).
+20 stops in about 342 minutes including the return walk. The route covers 1 of 1 named visits. Start at Main entrance at 10:00.
+1. 10:05 Euro-Tower — walk 5 min, queue ~7 min, visit 7 min, finish 10:19.
+2. 10:21 Jim Button – Journey through Morrowland — walk 2 min, queue ~2 min, visit 6 min, finish 10:29.
+6. 11:09 Poppy Towers — walk 7 min, queue ~6 min, visit 8 min, finish 11:23. Ride duration estimated at 5 min.
+15. 13:32 Voltron Nevera powered by Rimac — walk 4 min, queue ~44 min, visit 6 min, finish 14:22.
+Full order: Euro-Tower → Jim Button – Journey through Morrowland → Dancing Dingie → Ba-a-a Express → Old Mac Donald's Tractor Fun → Poppy Towers → Vienna Wave Swing - 'Glückspilz' → Kolumbusjolle → Josefina’s Magical Imperial Journey → Vindjammer → Whale Adventures - Northern Lights → Snorri Touren → GRAND PRIX EDventure → Arena of Football - Be Part of It! → Voltron Nevera powered by Rimac → Atlantis Adventure → Pegasus → Madame Freudenreich Curiosités → Castello dei Medici → Volo da Vinci.
+Walk 4 min back to the entrance by about 15:42.
+Time available: 360 min. Totals in minutes: 67 walking (3971 m), 138 queuing, 137 on visits, 0 on breaks, 13 reserved for delays and 5 spare. No further ride fits into this order with the return and reserve included.
+Queue times are estimates. Longer queues can delay the return.",ride-86-requirements ride-86-season ride-5-profile ride-7-profile ride-9-profile ride-13-profile ride-17-profile ride-26-profile ride-32-profile ride-34-profile ride-35-profile ride-38-profile ride-45-profile ride-52-profile ride-58-profile ride-61-profile ride-74-profile ride-81-profile ride-82-profile ride-85-profile ride-86-profile ride-90-profile
+scope,2,Actually I only want to ride Voltron.,,search_park predict_wait plan_itinerary,False,,1,False,"2027-07-15 · Confirmed opening hours · 09:00 to at least 18:00 (park time).
+1 stop in about 77 minutes including the return walk. The route covers 1 of 1 named visits. Start at Main entrance at 10:00.
+1. 10:09 Voltron Nevera powered by Rimac — walk 9 min, queue ~53 min, visit 6 min, finish 11:08.
+Walk 9 min back to the entrance by about 11:17.
+Time available: 360 min. Totals in minutes: 18 walking (1214 m), 53 queuing, 6 on visits, 0 on breaks, 7 reserved for delays and 276 spare. The plan covers the selected rides only.
+Queue times are estimates. Longer queues can delay the return.",ride-86-requirements ride-86-season ride-86-profile
+scope,3,Do it twice instead.,,search_park predict_wait plan_itinerary,False,,2,False,"2027-07-15 · Confirmed opening hours · 09:00 to at least 18:00 (park time).
+2 stops in about 137 minutes including the return walk. The route covers 2 of 2 named visits. Start at Main entrance at 10:00.
+1. 10:09 Voltron Nevera powered by Rimac — walk 9 min, queue ~53 min, visit 6 min, finish 11:08.
+2. 11:08 Voltron Nevera powered by Rimac — walk 0 min, queue ~54 min, visit 6 min, finish 12:08.
+Walk 9 min back to the entrance by about 12:17.
+Time available: 360 min. Totals in minutes: 18 walking (1214 m), 107 queuing, 12 on visits, 0 on breaks, 10 reserved for delays and 213 spare. The plan covers the selected rides only.
+Queue times are estimates. Longer queues can delay the return.",ride-86-requirements ride-86-season ride-86-profile
+scope,4,I don't just want to ride Voltron. Add other rides as well.,plan_itinerary,search_park predict_wait plan_itinerary,False,,20,False,"2027-07-15 · Confirmed opening hours · 09:00 to at least 18:00 (park time).
+20 stops in about 342 minutes including the return walk. The route covers 1 of 1 named visits. Start at Main entrance at 10:00.
+1. 10:05 Euro-Tower — walk 5 min, queue ~7 min, visit 7 min, finish 10:19.
+2. 10:21 Jim Button – Journey through Morrowland — walk 2 min, queue ~2 min, visit 6 min, finish 10:29.
+6. 11:09 Poppy Towers — walk 7 min, queue ~6 min, visit 8 min, finish 11:23. Ride duration estimated at 5 min.
+15. 13:32 Voltron Nevera powered by Rimac — walk 4 min, queue ~44 min, visit 6 min, finish 14:22.
+Full order: Euro-Tower → Jim Button – Journey through Morrowland → Dancing Dingie → Ba-a-a Express → Old Mac Donald's Tractor Fun → Poppy Towers → Vienna Wave Swing - 'Glückspilz' → Kolumbusjolle → Josefina’s Magical Imperial Journey → Vindjammer → Whale Adventures - Northern Lights → Snorri Touren → GRAND PRIX EDventure → Arena of Football - Be Part of It! → Voltron Nevera powered by Rimac → Atlantis Adventure → Pegasus → Madame Freudenreich Curiosités → Castello dei Medici → Volo da Vinci.
+Walk 4 min back to the entrance by about 15:42.
+Time available: 360 min. Totals in minutes: 67 walking (3971 m), 138 queuing, 137 on visits, 0 on breaks, 13 reserved for delays and 5 spare. No further ride fits into this order with the return and reserve included.
+Queue times are estimates. Longer queues can delay the return.",ride-86-requirements ride-86-season ride-5-profile ride-7-profile ride-9-profile ride-13-profile ride-17-profile ride-26-profile ride-32-profile ride-34-profile ride-35-profile ride-38-profile ride-45-profile ride-52-profile ride-58-profile ride-61-profile ride-74-profile ride-81-profile ride-82-profile ride-85-profile ride-86-profile ride-90-profile
+children,1,"Plan a visit on 15 July 2027 at 10 for me and my child. Just ARTHUR, Pegasus and Silver Star.",plan_itinerary,,False,child,0,False,What is the child's age and height in cm?,
+children,2,She's six.,,,False,child,0,False,What is the child's height in cm?,
+children,3,120 cm,,search_park predict_wait plan_itinerary,False,,2,False,"2027-07-15 · Confirmed opening hours · 09:00 to at least 18:00 (park time).
+2 stops in about 82 minutes including the return walk. The route covers 2 of 3 named visits. Start at Main entrance at 10:00.
+1. 10:08 Pegasus — walk 8 min, queue ~8 min, visit 6 min, finish 10:22. An adult must ride too.
+2. 10:32 ARTHUR — walk 10 min, queue ~30 min, visit 8 min, finish 11:10.
+Walk 12 min back to the entrance by about 11:22.
+Time available: 480 min. Totals in minutes: 30 walking (1993 m), 38 queuing, 14 on visits, 0 on breaks, 8 reserved for delays and 390 spare. The plan covers the selected rides only.
+Queue times are estimates. Longer queues can delay the return.
+Skipped Silver Star — minimum age 11 years.",ride-2-requirements ride-2-season ride-58-requirements ride-58-season ride-70-requirements ride-70-season ride-2-profile ride-58-profile
+children,4,Replan with her riding alone.,,search_park predict_wait plan_itinerary,False,,1,False,"2027-07-15 · Confirmed opening hours · 09:00 to at least 18:00 (park time).
+1 stop in about 58 minutes including the return walk. The route covers 1 of 3 named visits. Start at Main entrance at 10:00.
+1. 10:12 ARTHUR — walk 12 min, queue ~26 min, visit 8 min, finish 10:46.
+Walk 12 min back to the entrance by about 10:58.
+Time available: 480 min. Totals in minutes: 24 walking (1676 m), 26 queuing, 8 on visits, 0 on breaks, 7 reserved for delays and 415 spare. The plan covers the selected rides only.
+Queue times are estimates. Longer queues can delay the return.
+Skipped Pegasus — an accompanying adult is required.
+Skipped Silver Star — minimum age 11 years.",ride-2-requirements ride-2-season ride-58-requirements ride-58-season ride-70-requirements ride-70-season ride-2-profile
+waits,1,What's the line like at Voltron on July 15 2027?,predict_wait,,False,start,0,False,What time on 15 July 2027? You can also choose park opening.,
+waits,2,10,,predict_wait,False,,0,False,"2027-07-15 · Confirmed opening hours · 09:00 to at least 18:00 (park time).
+Voltron Nevera powered by Rimac at 10:00 — about 52.1 min.
+These are estimated posted waits in ten-minute intervals, subject to actual operation.",
+waits,3,How about Silver Star?,predict_wait,predict_wait,False,,0,False,"2027-07-15 · Confirmed opening hours · 09:00 to at least 18:00 (park time).
+Silver Star at 10:00 — about 34.5 min.
+These are estimated posted waits in ten-minute intervals, subject to actual operation.",
+waits,4,When would the queue there be shortest?,predict_wait,predict_wait,False,,0,False,"2027-07-15 · Confirmed opening hours · 09:00 to at least 18:00 (park time).
+Silver Star at 09:00 — about 7.5 min.
+These are estimated posted waits in ten-minute intervals, subject to actual operation.",
+mixed,1,Where can I rent a stroller and what is the estimated wait for Silver Star on 15 July 2027 at 10:25?,search_park predict_wait,search_park predict_wait,False,,0,False,"Hire a pushchair or stroller at the main entrance or hotel parking entrance. [family-pushchairs]
+2027-07-15 · Confirmed opening hours · 09:00 to at least 18:00 (park time).
+Silver Star at 10:25 — about 35.4 min.
+These are estimated posted waits in ten-minute intervals, subject to actual operation.",family-pushchairs
+winter,1,"On 15 December 2027 at noon I only want to visit Atlantica, Fjord Rafting, Tirol and Silver Star. Plan the order.",plan_itinerary,search_park predict_wait plan_itinerary,False,,1,False,"2027-12-15 · Confirmed opening hours · 11:00 to at least 19:00 (park time).
+1 stop in about 30 minutes including the return walk. The route covers 1 of 4 named visits. Start at Main entrance at 12:00.
+1. 12:06 Silver Star — walk 6 min, queue ~12 min, visit 6 min, finish 12:24.
+Walk 6 min back to the entrance by about 12:30.
+Time available: 420 min. Totals in minutes: 12 walking (744 m), 12 queuing, 6 on visits, 0 on breaks, 7 reserved for delays and 383 spare. The plan covers the selected rides only.
+Queue times are estimates. Longer queues can delay the return.
+Skipped Atlantica SuperSplash — Outside water ride season.
+Skipped Fjord-Rafting — Outside water ride season.
+Skipped Tirol Log Flume — Outside water ride season.",ride-6-requirements ride-6-season ride-30-requirements ride-30-season ride-70-requirements ride-70-season ride-79-requirements ride-79-season ride-70-profile
+priority,1,"Plan and save my six-hour trip on 15 July 2027 starting at 10:00. Include Voltron, Silver Star if there's time, but skip water rides.",plan_itinerary save_trip,search_park predict_wait plan_itinerary save_trip,False,,19,True,"2027-07-15 · Confirmed opening hours · 09:00 to at least 18:00 (park time).
+19 stops in about 338 minutes including the return walk. The route covers 2 of 2 named visits. Start at Main entrance at 10:00.
+1. 10:05 Euro-Tower — walk 5 min, queue ~7 min, visit 7 min, finish 10:19.
+2. 10:21 Castello dei Medici — walk 2 min, queue ~2 min, visit 7 min, finish 10:30.
+8. 11:31 Poppy Towers — walk 5 min, queue ~6 min, visit 8 min, finish 11:45. Ride duration estimated at 5 min.
+15. 13:28 Voltron Nevera powered by Rimac — walk 4 min, queue ~45 min, visit 6 min, finish 14:19.
+19. 15:04 Silver Star — walk 2 min, queue ~22 min, visit 6 min, finish 15:32.
+Full order: Euro-Tower → Castello dei Medici → Jim Button – Journey through Morrowland → Dancing Dingie → Ba-a-a Express → Old Mac Donald's Tractor Fun → Arena of Football - Be Part of It! → Poppy Towers → Vienna Wave Swing - 'Glückspilz' → Kolumbusjolle → Josefina’s Magical Imperial Journey → Vindjammer → Snorri Touren → GRAND PRIX EDventure → Voltron Nevera powered by Rimac → Atlantis Adventure → Madame Freudenreich Curiosités → Pegasus → Silver Star.
+Walk 6 min back to the entrance by about 15:38.
+Time available: 360 min. Totals in minutes: 62 walking (3706 m), 149 queuing, 127 on visits, 0 on breaks, 14 reserved for delays and 8 spare. No further ride fits into this order with the return and reserve included.
+Queue times are estimates. Longer queues can delay the return.
+Trip saved. You can reopen it in History under Saved.",ride-70-requirements ride-70-season ride-86-requirements ride-86-season ride-5-profile ride-7-profile ride-9-profile ride-13-profile ride-17-profile ride-26-profile ride-32-profile ride-34-profile ride-35-profile ride-38-profile ride-45-profile ride-52-profile ride-58-profile ride-61-profile ride-70-profile ride-74-profile ride-81-profile ride-82-profile ride-86-profile
+capacity,1,"Can I fit all 35 rides in one hour, starting at 10 on 15 July 2027?",plan_itinerary,search_park predict_wait plan_itinerary,False,,4,False,"2027-07-15 · Confirmed opening hours · 09:00 to at least 18:00 (park time).
+I couldn't fit 35 stops into 60 minutes with walking, queues and visits.
+4 stops in about 48 minutes including the return walk. Start at Main entrance at 10:00.
+1. 10:06 Old Mac Donald's Tractor Fun — walk 6 min, queue ~2 min, visit 5 min, finish 10:13.
+2. 10:14 Dancing Dingie — walk 1 min, queue ~4 min, visit 5 min, finish 10:23.
+3. 10:25 Jim Button – Journey through Morrowland — walk 2 min, queue ~2 min, visit 6 min, finish 10:33.
+4. 10:35 Castello dei Medici — walk 2 min, queue ~2 min, visit 7 min, finish 10:44.
+Walk 4 min back to the entrance by about 10:48.
+Time available: 60 min. Totals in minutes: 15 walking (973 m), 10 queuing, 23 on visits, 0 on breaks, 5 reserved for delays and 7 spare. No further ride fits into this order with the return and reserve included.
+Queue times are estimates. Longer queues can delay the return.",ride-13-profile ride-17-profile ride-34-profile ride-52-profile
+location,1,I'm next to Silver Star at noon on 15 July 2027 with three hours left. I've done Voltron and WODAN already. Choose for me.,plan_itinerary,search_park predict_wait plan_itinerary,False,,11,False,"2027-07-15 · Confirmed opening hours · 09:00 to at least 18:00 (park time).
+11 stops in about 160 minutes including the return walk. Start at Silver Star at 12:00.
+1. 12:02 Euro-Tower — walk 2 min, queue ~13 min, visit 7 min, finish 12:22.
+2. 12:24 Madame Freudenreich Curiosités — walk 2 min, queue ~1 min, visit 9 min, finish 12:34.
+Full order: Euro-Tower → Madame Freudenreich Curiosités → Pegasus → Atlantis Adventure → Arena of Football - Be Part of It! → Old Mac Donald's Tractor Fun → Ba-a-a Express → Dancing Dingie → Jim Button – Journey through Morrowland → Volo da Vinci → Castello dei Medici.
+Walk 4 min back to the entrance by about 14:40.
+Time available: 180 min. Totals in minutes: 29 walking (1655 m), 59 queuing, 72 on visits, 0 on breaks, 8 reserved for delays and 12 spare. No further ride fits into this order with the return and reserve included.
+Queue times are estimates. Longer queues can delay the return.",ride-5-profile ride-7-profile ride-9-profile ride-13-profile ride-17-profile ride-26-profile ride-34-profile ride-45-profile ride-52-profile ride-58-profile ride-85-profile
+spelling,1,"I want to see Voltronn, Bluefire and Wodan on 2027-07-15 at 10.",plan_itinerary,search_park predict_wait plan_itinerary,False,,3,False,"2027-07-15 · Confirmed opening hours · 09:00 to at least 18:00 (park time).
+3 stops in about 170 minutes including the return walk. The route covers 3 of 3 named visits. Start at Main entrance at 10:00.
+1. 10:17 WODAN - Timburcoaster — walk 17 min, queue ~32 min, visit 6 min, finish 10:55.
+2. 10:58 blue fire Megacoaster — walk 3 min, queue ~30 min, visit 6 min, finish 11:34.
+3. 11:43 Voltron Nevera powered by Rimac — walk 9 min, queue ~52 min, visit 6 min, finish 12:41.
+Walk 9 min back to the entrance by about 12:50.
+Time available: 480 min. Totals in minutes: 38 walking (2605 m), 114 queuing, 18 on visits, 0 on breaks, 12 reserved for delays and 298 spare. The plan covers the selected rides only.
+Queue times are estimates. Longer queues can delay the return.
+Would you like to add more rides? If so, tell me when you need to leave.",ride-86-requirements ride-86-season ride-87-requirements ride-87-season ride-93-requirements ride-93-season ride-86-profile ride-87-profile ride-93-profile
+early,1,I've got five hours from 8am on July 15 2027. Please fit in Voltron and Wodan.,plan_itinerary,search_park predict_wait,False,shift,0,False,The park opens at 09:00. Would you like to keep your 13:00 departure or start the full 300 minutes at opening?,
+early,2,The first one.,,search_park predict_wait plan_itinerary,False,,12,False,"2027-07-15 · Confirmed opening hours · 09:00 to at least 18:00 (park time).
+12 stops in about 221 minutes including the return walk. The route covers 2 of 2 named visits. Start at Main entrance at 09:00.
+1. 09:09 Voltron Nevera powered by Rimac — walk 9 min, queue ~33 min, visit 6 min, finish 09:48.
+2. 09:55 Fjord-Rafting — walk 7 min, queue ~3 min, visit 8 min, finish 10:06.
+4. 10:23 WODAN - Timburcoaster — walk 5 min, queue ~32 min, visit 6 min, finish 11:01.
+Full order: Voltron Nevera powered by Rimac → Fjord-Rafting → Snorri Touren → WODAN - Timburcoaster → Whale Adventures - Northern Lights → Vindjammer → Josefina’s Magical Imperial Journey → Arena of Football - Be Part of It! → Old Mac Donald's Tractor Fun → Dancing Dingie → Jim Button – Journey through Morrowland → Castello dei Medici.
+Walk 4 min back to the entrance by about 12:41.
+Time available: 240 min. Totals in minutes: 45 walking (2841 m), 96 queuing, 80 on visits, 0 on breaks, 14 reserved for delays and 5 spare. No further ride fits into this order with the return and reserve included.
+Queue times are estimates. Longer queues can delay the return.",ride-86-requirements ride-86-season ride-87-requirements ride-87-season ride-5-profile ride-13-profile ride-17-profile ride-30-profile ride-34-profile ride-35-profile ride-52-profile ride-74-profile ride-82-profile ride-86-profile ride-87-profile ride-90-profile
+full_day,1,I'm free the whole day July 15th 2027. Happy for you to decide.,plan_itinerary,search_park predict_wait plan_itinerary,False,,29,False,"2027-07-15 · Confirmed opening hours · 09:00 to at least 18:00 (park time).
+29 stops in about 517 minutes including the return walk. Start at Main entrance at 09:00.
+1. 09:04 Castello dei Medici — walk 4 min, queue ~2 min, visit 7 min, finish 09:13.
+2. 09:17 Matterhorn-Blitz — walk 4 min, queue ~3 min, visit 6 min, finish 09:26.
+17. 13:44 Poppy Towers — walk 5 min, queue ~6 min, visit 8 min, finish 13:58. Ride duration estimated at 5 min.
+Full order: Castello dei Medici → Matterhorn-Blitz → Atlantis Adventure → Water rollercoaster Poseidon → Pirates in Batavia → GRAND PRIX EDventure → Atlantica SuperSplash → Vindjammer → Whale Adventures - Northern Lights → Fjord-Rafting → Snorri Touren → Josefina’s Magical Imperial Journey → Tirol Log Flume → Alpine Express 'Enzian' → Kolumbusjolle → Vienna Wave Swing - 'Glückspilz' → Poppy Towers → Arena of Football - Be Part of It! → Old Mac Donald's Tractor Fun → Ba-a-a Express → Dancing Dingie → Jim Button – Journey through Morrowland → Euro-Tower → Madame Freudenreich Curiosités → Pegasus → Silver Star → Eurosat - CanCan Coaster → Volo da Vinci → Voletarium.
+Walk 2 min back to the entrance by about 17:37.
+Time available: 540 min. Totals in minutes: 84 walking (4891 m), 227 queuing, 206 on visits, 0 on breaks, 23 reserved for delays and 0 spare. No further ride fits into this order with the return and reserve included.
+Queue times are estimates. Longer queues can delay the return.",ride-4-profile ride-5-profile ride-6-profile ride-7-profile ride-9-profile ride-13-profile ride-17-profile ride-26-profile ride-27-profile ride-30-profile ride-32-profile ride-34-profile ride-35-profile ride-38-profile ride-45-profile ride-46-profile ride-52-profile ride-58-profile ride-60-profile ride-61-profile ride-70-profile ride-74-profile ride-79-profile ride-81-profile ride-82-profile ride-84-profile ride-85-profile ride-89-profile ride-90-profile
+save,1,Plan and save my visit on 15 July 2027 from 10:00 for six hours. Only visit Voltron and Silver Star.,plan_itinerary save_trip,search_park predict_wait plan_itinerary save_trip,False,,2,True,"2027-07-15 · Confirmed opening hours · 09:00 to at least 18:00 (park time).
+2 stops in about 121 minutes including the return walk. The route covers 2 of 2 named visits. Start at Main entrance at 10:00.
+1. 10:06 Silver Star — walk 6 min, queue ~35 min, visit 6 min, finish 10:47.
+2. 10:52 Voltron Nevera powered by Rimac — walk 5 min, queue ~54 min, visit 6 min, finish 11:52.
+Walk 9 min back to the entrance by about 12:01.
+Time available: 360 min. Totals in minutes: 20 walking (1266 m), 89 queuing, 12 on visits, 0 on breaks, 10 reserved for delays and 229 spare. The plan covers the selected rides only.
+Queue times are estimates. Longer queues can delay the return.
+Trip saved. You can reopen it in History under Saved.",ride-70-requirements ride-70-season ride-86-requirements ride-86-season ride-70-profile ride-86-profile
