@@ -3,10 +3,11 @@ import { ArrowLeft, Bookmark, Check, ExternalLink, Maximize, Minus, Plus, X, Pla
 import { Entrance, Grounds, Marker, byId, rides, leg } from './MapLayer.jsx'
 import { RideList, prettyDay } from './controls.jsx'
 import { Trip, Evidence } from './Itinerary.jsx'
+import { advance, currentLeg } from './playback.js'
 import './map.css'
 
 function buildLegs(plan){
-  if(!plan)return []
+  if(!plan?.stops?.length)return []
   let from=plan.origin_id
   return [...plan.stops,{ride_id:0,attraction:'Main entrance',arrival:plan.return_at,walk_min:plan.return_min,walk_m:plan.return_m}].map(stop=>{
     const path=leg(from,stop.ride_id)
@@ -62,8 +63,10 @@ function DayCard({ride:r,plan,v,selected,close,add}){
   </div>
 }
 
-function Player({legs,index,setIndex,playing,setPlaying,speed,setSpeed,progress,exit}){
+function Player({legs,index,setIndex,playing,setPlaying,speed,setSpeed,position,exit}){
   const stop=legs[index]
+  if(!stop)return null
+  const finished=position>=legs.length
   return <>
     <div className="previewInfo"><small>{stop.ride_id?'Stop '+(index+1)+' of '+(legs.length-1):'Return walk'}</small>
       <strong>{stop.attraction}</strong>
@@ -71,9 +74,9 @@ function Player({legs,index,setIndex,playing,setPlaying,speed,setSpeed,progress,
     </div>
     <div className="playbar">
       <button aria-label="Previous leg" onClick={()=>setIndex(Math.max(0,index-1))}><SkipBack size={17}/></button>
-      <button className="primary" aria-label={playing?'Pause':'Play'} onClick={()=>{if(progress>=1)setIndex(0);setPlaying(!playing)}}>{playing?<Pause size={17}/>:progress>=1?<RotateCcw size={17}/>:<Play size={17}/>}</button>
+      <button className="primary" aria-label={playing?'Pause':'Play'} onClick={()=>{if(finished)setIndex(0);setPlaying(!playing)}}>{playing?<Pause size={17}/>:finished?<RotateCcw size={17}/>:<Play size={17}/>}</button>
       <button aria-label="Next leg" onClick={()=>setIndex(Math.min(legs.length-1,index+1))}><SkipForward size={17}/></button>
-      <input aria-label="Route progress" type="range" min="0" max={legs.length} step="0.001" value={progress*legs.length} onChange={e=>setIndex(+e.target.value)}/>
+      <input aria-label="Route progress" type="range" min="0" max={legs.length} step="0.001" value={position} onChange={e=>setIndex(e.target.valueAsNumber)}/>
       <button onClick={()=>setSpeed(speed===4?1:speed*2)}>{speed}×</button>
       <button onClick={exit} aria-label="Exit preview"><X size={19}/></button>
     </div>
@@ -84,14 +87,15 @@ const home={x:838,y:520,k:1}
 function Canvas({plan,legs,preview,exit,focus,choose,add,v}){
   const surface=useRef(),path=useRef(),dot=useRef(),touches=useRef(new Map()),drag=useRef(false)
   const [view,move]=useState(home),[size,resize]=useState([800,800])
-  const [progress,seek]=useState(0),[playing,play]=useState(true),[speed,rate]=useState(1)
+  const [position,seek]=useState(0),[playing,play]=useState(true),[speed,rate]=useState(1)
   const [width,height]=size
   const top=preview&&width<820?122:0, bottom=preview?86:0
   const zoom=Math.min(width/638,Math.max(160,height-top-bottom)/1030)*view.k
   const w=width/zoom,h=height/zoom
   const selected=focus?.index??-1
-  const index=preview?Math.min(legs.length-1,Math.floor(progress*legs.length)):selected
-  const fraction=preview?Math.min(1,(progress*legs.length-index)*1.24):1
+  const frameState=preview?currentLeg(position,legs.length):null
+  const index=frameState?.index??selected
+  const fraction=frameState?.fraction??1
   const active=legs[index]
   const select=(r)=>{
     if(drag.current||preview)return
@@ -106,18 +110,18 @@ function Canvas({plan,legs,preview,exit,focus,choose,add,v}){
   },[])
   useEffect(()=>{
     if(!preview){seek(0);play(true);return}
-    if(!playing)return
-    let frame,last=performance.now()
+    if(!playing||!legs.length)return
+    let frame,last
     function tick(now){
-      const delta=Math.min(100,now-last)*speed/(3400*legs.length)
+      const previous=last
       last=now
-      seek(n=>Math.min(1,n+delta))
+      if(previous!=null)seek(n=>advance(n,previous,now,speed,legs.length))
       frame=requestAnimationFrame(tick)
     }
     frame=requestAnimationFrame(tick)
     return ()=>cancelAnimationFrame(frame)
   },[playing,speed,preview,legs])
-  useEffect(()=>{if(progress===1)play(false)},[progress])
+  useEffect(()=>{if(position>=legs.length&&preview)play(false)},[position,legs.length,preview])
   useEffect(()=>{
     if(!path.current||!dot.current)return
     const xy=path.current.getPointAtLength(path.current.getTotalLength()*fraction)
@@ -179,7 +183,7 @@ function Canvas({plan,legs,preview,exit,focus,choose,add,v}){
       <button aria-label="Fit park" onClick={()=>{move(home);choose(null,-1)}}><Maximize/></button>
     </div>
     {!preview&&focus?.ride&&<DayCard key={focus.ride.id+'-'+selected} ride={focus.ride} plan={plan} v={v} selected={selected} add={add} close={()=>choose(null,-1)}/>}
-    {preview&&<Player legs={legs} index={index} progress={progress} setIndex={n=>seek(n/legs.length)} playing={playing} setPlaying={play} speed={speed} setSpeed={rate} exit={exit}/>}
+    {preview&&<Player legs={legs} index={index} position={position} setIndex={n=>seek(clamp(n,0,legs.length))} playing={playing} setPlaying={play} speed={speed} setSpeed={rate} exit={exit}/>}
     <div className="credits">Illustrated map · <a target="_blank" rel="noreferrer" href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a></div>
   </section>
 }
@@ -195,7 +199,7 @@ export default function ParkMap({data,prefs,add,close,save,history,location}){
     <div className="mapTop">
       <button onClick={close}><ArrowLeft size={17}/>Back to chat</button>
       <b>Europa-Park <span>· Rust, Germany</span></b>
-      {plan?<button className="primary" onClick={()=>{setFocus(null);setPreview(!preview)}}>{preview?<><X size={17}/>Exit preview</>:<><Play size={15} fill="currentColor"/>Preview route</>}</button>:<button aria-label="Close panel" onClick={close}><X size={18}/></button>}
+      {plan?<button className="primary" disabled={!legs.length} onClick={()=>{setFocus(null);setPreview(!preview)}}>{preview?<><X size={17}/>Exit preview</>:<><Play size={15} fill="currentColor"/>Preview route</>}</button>:<button aria-label="Close panel" onClick={close}><X size={18}/></button>}
     </div>
     {!preview&&<aside className="mapPanel">
       {plan?<><div className="spread"><h2>{data.saved_trip_id?'Saved itinerary':'Your itinerary'}</h2>
