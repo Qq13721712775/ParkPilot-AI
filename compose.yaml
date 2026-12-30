@@ -47,7 +47,7 @@ services:
       start_period: 180s
       retries: 12
   frontend:
-    image: ${IMAGE_PREFIX:-qq13721712775}/parkpilot-frontend:${IMAGE_TAG:-1.0}
+    image: ${IMAGE_PREFIX:-qq13721712775}/parkpilot-frontend:${FRONTEND_TAG:-1.0.1}
     build: ./app/frontend
     environment:
       API_URL: http://backend:8003
