@@ -1,10 +1,11 @@
 {
   "name": "parkpilot",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "scripts": {
     "build": "vite build",
+    "test": "node --test playback.test.js",
     "start": "node server.mjs"
   },
   "dependencies": {
