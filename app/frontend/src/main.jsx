@@ -12,7 +12,12 @@ import './style.css'
 const ParkMap=React.lazy(()=>import('./ParkMap.jsx'))
 
 async function api(path,data,method){
-  const res=await fetch('/api/'+path,{method:method||(data?'POST':'GET'), headers:{'Content-Type':'application/json'},body:JSON.stringify(data)})
+  const options = {method: method || (data == null ? 'GET' : 'POST')}
+  if (data != null) {
+    options.headers = {'Content-Type': 'application/json'}
+    options.body = JSON.stringify(data)
+  }
+  const res = await fetch('/api/' + path, options)
   if(!res.ok){
     const msg=await res.json().catch(()=>({}))
     throw new Error(typeof msg.detail==='string'?msg.detail:'The service is unavailable. Please try again.')
